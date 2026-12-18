@@ -1,0 +1,163 @@
+type Value = 
+ variant {
+   "bool": bool;
+   float: float64;
+   "int": int;
+   "nat": nat;
+   "null";
+   "text": text;
+ };
+type UserRole = 
+ variant {
+   admin;
+   guest;
+   user;
+ };
+type Timestamp = int;
+type StreamingStrategy = variant {
+                           Callback:
+                            record {
+                              callback:
+                               func (StreamingCallbackToken) ->
+                                (StreamingCallbackHttpResponse) query;
+                              token: StreamingCallbackToken;
+                            };};
+type StreamingCallbackToken = 
+ record {
+   content_encoding: text;
+   index: nat;
+   key: text;
+   sha256: opt blob;
+ };
+type StreamingCallbackHttpResponse = 
+ record {
+   body: blob;
+   token: opt StreamingCallbackToken;
+ };
+type Result__1 = 
+ variant {
+   err: Error;
+   ok;
+ };
+type Result = 
+ record {
+   hasMore: bool;
+   rows: vec vec Cell;
+ };
+type Response = 
+ record {
+   body: blob;
+   headers: vec HeaderField;
+   status_code: nat16;
+   streaming_strategy: opt StreamingStrategy;
+   upgrade: opt bool;
+ };
+type Request = 
+ record {
+   body: blob;
+   certificate_version: opt nat16;
+   headers: vec HeaderField;
+   method: text;
+   url: text;
+ };
+type ReportHistoryEntry = 
+ record {
+   at: Timestamp;
+   online: bool;
+ };
+type InstallationView = 
+ record {
+   address: text;
+   createdAt: Timestamp;
+   history: vec ReportHistoryEntry;
+   id: nat;
+   lastCheckedAt: Timestamp;
+   lastError: text;
+   lastReportAt: Timestamp;
+   lastSeenAt: Timestamp;
+   name: text;
+   note: text;
+   online: bool;
+   reportedHostname: text;
+   reportedStatus: text;
+   reportedVersion: text;
+   statusEndpoint: text;
+ };
+type InstallationReport = 
+ record {
+   id: nat;
+   reportToken: text;
+ };
+type Installation = 
+ record {
+   address: text;
+   createdAt: Timestamp;
+   history: vec ReportHistoryEntry;
+   id: nat;
+   lastCheckedAt: Timestamp;
+   lastError: text;
+   lastReportAt: Timestamp;
+   lastSeenAt: Timestamp;
+   name: text;
+   note: text;
+   online: bool;
+   reportToken: text;
+   reportedHostname: text;
+   reportedStatus: text;
+   reportedVersion: text;
+   statusEndpoint: text;
+ };
+type HeaderField = 
+ record {
+   text;
+   text;
+ };
+type Error = 
+ variant {
+   AmbiguousAttribute: record {
+                         field: text;
+                         sources: vec text;
+                       };
+   FrontendOriginMismatch: record {
+                             expected: vec text;
+                             got: text;
+                           };
+   FrontendOriginsNotConfigured;
+   MalformedCandid;
+   MissingField: text;
+   MixedSsoSources: record {
+                      otherKeys: vec text;
+                      ssoKeys: vec text;
+                    };
+   NoAttributes;
+   Stale: record {ageNs: nat;};
+   UnknownNonce;
+   UntrustedSsoSource: record {domain: text;};
+ };
+type Cell = 
+ record {
+   name: text;
+   value: Value;
+ };
+service : {
+  _initialize_access_control: () -> ();
+  _internet_identity_sign_in_finish: () -> (Result__1);
+  _internet_identity_sign_in_start: () -> (blob);
+  addInstallation: (name: text, address: text, statusEndpoint: text, note:
+   text) -> (Installation);
+  assignCallerUserRole: (user: principal, role: UserRole) -> ();
+  execute: (qJson: text) -> (Result) query;
+  getApiDoc: () -> (text) query;
+  getCallerUserRole: () -> (UserRole) query;
+  getInstallationReport: (id: nat) -> (opt InstallationReport) query;
+  getStaleThreshold: () -> (Timestamp) query;
+  http_request: (req: Request) -> (Response) query;
+  http_request_update: (req: Request) -> (Response);
+  isCallerAdmin: () -> (bool) query;
+  isCallerOwner: () -> (bool) query;
+  listInstallations: () -> (vec InstallationView) query;
+  removeInstallation: (id: nat) -> (bool);
+  schema: () -> (text) query;
+  updateInstallation: (id: nat, name: text, address: text, statusEndpoint:
+   text, note: text) -> (opt Installation);
+}

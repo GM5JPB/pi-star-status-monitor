@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "no-alerts-entry-point",
+    "kind": "interactive",
+    "goal": "A signed-in owner finds no alerts entry point or alert controls anywhere in the app",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Open the /alerts page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Pi-Star Status"
+      },
+      {
+        "afterStep": 0,
+        "expectNoText": "Alert email"
+      },
+      {
+        "afterStep": 0,
+        "expectNoText": "SMTP"
+      },
+      {
+        "afterStep": 0,
+        "expectNoText": "Test Alert"
+      },
+      {
+        "afterStep": 1,
+        "expectNoText": "Alert history"
+      },
+      {
+        "afterStep": 1,
+        "expectNoText": "SMTP gateway"
+      }
+    ]
+  }
+}

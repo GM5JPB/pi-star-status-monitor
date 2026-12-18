@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-15T13:52:37.971Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Sign in with Internet Identity\"",
+        "target": {
+          "role": "button",
+          "name": "Sign in with Internet Identity"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Add installation\" (1 of 2)",
+        "target": {
+          "role": "button",
+          "name": "Add installation",
+          "position": {
+            "index": 0,
+            "of": 2
+          }
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "add-installation-shows-report-url.e2e.ts::add-installation-shows-report-url",
+      "targetId": "web",
+      "instructionDigest": "2ec759fa23f4f7c57836db89340adf3a86d46f1223440bc1a5c1c722dc25aa7e",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Signed in with Internet Identity, then pressed \"Add installation\". The \"Add installation\" dialog is open with Name, HTTP address, Note (optional) fields and Cancel/Save buttons.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Add installation"
+      },
+      {
+        "text": "Track a Pi-Star device by its HTTP address."
+      },
+      {
+        "text": "Name"
+      },
+      {
+        "role": "textbox",
+        "name": "Name",
+        "placeholder": "e.g. Kitchen Pi-Star"
+      },
+      {
+        "text": "HTTP address"
+      },
+      {
+        "role": "textbox",
+        "name": "HTTP address",
+        "placeholder": "https://pistar.local"
+      },
+      {
+        "text": "Note (optional)"
+      },
+      {
+        "role": "textbox",
+        "name": "Note (optional)",
+        "placeholder": "Where it lives, what it covers…"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Pi-Star Status"
+      },
+      {
+        "text": "Push-reported status for your Pi-Star installations"
+      },
+      {
+        "role": "button",
+        "name": "Sign in with Internet Identity"
+      },
+      {
+        "role": "heading",
+        "name": "No installations yet"
+      },
+      {
+        "text": "Add your first Pi-Star installation to get its report URL and start receiving status."
+      }
+    ],
+    "endWaitMs": 10653,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

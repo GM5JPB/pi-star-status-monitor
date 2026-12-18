@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "dashboard-shows-installation",
+    "kind": "interactive",
+    "goal": "The public dashboard lists an installation with its online state, last-seen time and uptime graph, and the owner adds one and sees its report URL and cron command",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Sign in",
+      "Press Add Installation",
+      "Add an installation named Pi-Star Repeater with the address 192.168.1.50 and press Save",
+      "Reload the page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Pi-Star Status"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Name"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Pi-Star Repeater"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "192.168.1.50"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Report URL"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "*/5 * * * *"
+      },
+      {
+        "afterStep": 2,
+        "expectNoText": "Alerts"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Pi-Star Repeater"
+      }
+    ]
+  }
+}

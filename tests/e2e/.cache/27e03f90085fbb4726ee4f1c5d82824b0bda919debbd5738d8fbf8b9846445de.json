@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-17T08:05:22.950Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Sign in with Internet Identity\"",
+        "target": {
+          "role": "button",
+          "name": "Sign in with Internet Identity"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "no-alerts-entry-point.e2e.ts::no-alerts-entry-point",
+      "targetId": "web",
+      "instructionDigest": "c9ac5252638f8e0503435ea4c9f1bcf888c71131e9cff61a9678628cf71c38e0",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Sign-in completed: the header now shows a \"Sign out\" button and the signed-in view lists installations with Add installation, Edit and Remove controls. The /alerts page has not been opened yet.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "Sign out"
+      },
+      {
+        "role": "button",
+        "name": "Add installation"
+      },
+      {
+        "text": "Report URL"
+      },
+      {
+        "role": "button",
+        "name": "Copy report URL for Home Pi-Star",
+        "text": "Copy URL"
+      },
+      {
+        "text": "Cron command"
+      },
+      {
+        "role": "button",
+        "name": "Copy cron command for Home Pi-Star",
+        "text": "Copy command"
+      },
+      {
+        "role": "button",
+        "name": "Edit"
+      },
+      {
+        "role": "button",
+        "name": "Remove"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "button",
+        "name": "Sign in with Internet Identity"
+      }
+    ],
+    "endWaitMs": 10132,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

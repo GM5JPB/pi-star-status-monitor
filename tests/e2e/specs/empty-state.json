@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "empty-state",
+    "kind": "static",
+    "goal": "A visitor sees the empty dashboard before any installation exists",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the app"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "No installations yet"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Push-reported status for your Pi-Star installations"
+      }
+    ]
+  }
+}

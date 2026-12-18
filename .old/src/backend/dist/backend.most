@@ -1,0 +1,479 @@
+// Version: 4.0.0
+type AccessControlState__204832294 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__256279894>
+  };
+type AlertHistoryEntry__292412241 =
+  {
+    alertedAt : Int;
+    id : Nat;
+    installationId : Nat;
+    installationName : Text;
+    offlineSince : Int;
+    recipient : Text
+  };
+type AlertHistoryEntry__339608244 =
+  {
+    alertedAt : Int;
+    id : Nat;
+    installationId : Nat;
+    installationName : Text;
+    offlineSince : Int;
+    recipient : Text
+  };
+type AlertHistoryEntry__448546254 =
+  {
+    alertedAt : Int;
+    id : Nat;
+    installationId : Nat;
+    installationName : Text;
+    offlineSince : Int;
+    recipient : Text
+  };
+type AlertHistoryEntry__725287827 =
+  {
+    alertedAt : Int;
+    id : Nat;
+    installationId : Nat;
+    installationName : Text;
+    offlineSince : Int;
+    recipient : Text
+  };
+type AlertSettings__134715765 =
+  {
+    enabled : Bool;
+    fromAddress : Text;
+    recipientEmail : Text;
+    smtpHost : Text;
+    smtpPassword : Text;
+    smtpPort : Nat;
+    smtpUsername : Text;
+    updatedAt : Int
+  };
+type AlertSettings__433129164 =
+  {enabled : Bool; recipientEmail : Text; updatedAt : Int};
+type Data__788600287<K, V> =
+  {var count : Nat__402453670; kvs : [var ?(K, V)]};
+type Installation__298307009 =
+  {
+    address : Text;
+    createdAt : Timestamp__301639476;
+    history : [ReportHistoryEntry__866432001];
+    id : Nat;
+    lastCheckedAt : Timestamp__301639476;
+    lastError : Text;
+    lastReportAt : Timestamp__301639476;
+    lastSeenAt : Timestamp__301639476;
+    name : Text;
+    note : Text;
+    online : Bool;
+    reportToken : Text;
+    reportedHostname : Text;
+    reportedStatus : Text;
+    reportedVersion : Text;
+    statusEndpoint : Text
+  };
+type Installation__349690516 =
+  {
+    address : Text;
+    createdAt : Int;
+    id : Nat;
+    lastCheckedAt : Int;
+    lastError : Text;
+    lastSeenAt : Int;
+    name : Text;
+    note : Text;
+    online : Bool
+  };
+type Installation__654215703 =
+  {
+    address : Text;
+    alertedAt : Int;
+    createdAt : Int;
+    history : [{at : Int; online : Bool}];
+    id : Nat;
+    lastCheckedAt : Int;
+    lastError : Text;
+    lastReportAt : Int;
+    lastSeenAt : Int;
+    name : Text;
+    note : Text;
+    online : Bool;
+    reportToken : Text;
+    reportedHostname : Text;
+    reportedStatus : Text;
+    reportedVersion : Text;
+    statusEndpoint : Text
+  };
+type Installation__684049361 =
+  {
+    address : Text;
+    alertedAt : Int;
+    createdAt : Int;
+    history : [{at : Int; online : Bool}];
+    id : Nat;
+    lastCheckedAt : Int;
+    lastError : Text;
+    lastReportAt : Int;
+    lastSeenAt : Int;
+    name : Text;
+    note : Text;
+    online : Bool;
+    reportToken : Text;
+    reportedHostname : Text;
+    reportedStatus : Text;
+    reportedVersion : Text;
+    statusEndpoint : Text
+  };
+type Internal__490304972<K, V> =
+  {children : [var ?Node__431649168<K, V>]; data : Data__788600287<K, V>};
+type Leaf__980843946<K, V> = {data : Data__788600287<K, V>};
+type Map__708614415<K, V> = Map__971250969<K, V>;
+type Map__89396485<K, V> =
+  {var root : Node__431649168<K, V>; var size : Nat__402453670};
+type Map__971250969<K, V> = Map__89396485<K, V>;
+type Nat__402453670 = Nat__920180692;
+type Nat__920180692 = Nat;
+type NewActor__1055490902 =
+  {
+    accessControlState : AccessControlState__204832294;
+    installationState : {var nextInstallationId : Nat};
+    installations : Map__708614415<Nat, NewInstallation__855100327>
+  };
+type NewActor__141502126 =
+  {
+    accessControlState : AccessControlState__204832294;
+    installationState : {var nextInstallationId : Nat};
+    installations : Map__708614415<Nat, NewInstallation__1032172976>
+  };
+type NewActor__155347611 =
+  {
+    accessControlState : AccessControlState__204832294;
+    alertHistory : {var entries : [AlertHistoryEntry__725287827]};
+    alertSettings : {var settings : NewAlertSettings__1007521670};
+    alertState : {var nextAlertId : Nat};
+    installationState : {var nextInstallationId : Nat};
+    installations : Map__708614415<Nat, Installation__654215703>
+  };
+type NewActor__285136420 =
+  {
+    accessControlState : AccessControlState__204832294;
+    installationState : {var nextInstallationId : Nat};
+    installations : Map__708614415<Nat, NewInstallation__471566000>
+  };
+type NewActor__368071236 =
+  {
+    accessControlState : AccessControlState__204832294;
+    installationState : {var nextInstallationId : Nat};
+    installations : Map__708614415<Nat, NewInstallation__950489976>
+  };
+type NewActor__563741893 =
+  {
+    accessControlState : AccessControlState__204832294;
+    installationState : {var nextInstallationId : Nat};
+    installations : Map__708614415<Nat, Installation__349690516>
+  };
+type NewActor__825219764 =
+  {
+    accessControlState : AccessControlState__204832294;
+    alertHistory : {var entries : [AlertHistoryEntry__448546254]};
+    alertSettings : {var settings : AlertSettings__433129164};
+    alertState : {var nextAlertId : Nat};
+    installationState : {var nextInstallationId : Nat};
+    installations : Map__708614415<Nat, NewInstallation__768140214>
+  };
+type NewActor__827399473 =
+  {
+    accessControlState : AccessControlState__204832294;
+    alertHistory : {var entries : [AlertHistoryEntry__292412241]};
+    alertSettings : {var settings : NewAlertSettings__239366515};
+    alertState : {var nextAlertId : Nat};
+    installationState : {var nextInstallationId : Nat};
+    installations : Map__708614415<Nat, Installation__684049361>
+  };
+type NewAlertSettings__1007521670 =
+  {
+    enabled : Bool;
+    recipientEmail : Text;
+    smtpHost : Text;
+    smtpPassword : Text;
+    smtpPort : Nat;
+    smtpUsername : Text;
+    updatedAt : Int
+  };
+type NewAlertSettings__239366515 =
+  {
+    enabled : Bool;
+    fromAddress : Text;
+    recipientEmail : Text;
+    smtpHost : Text;
+    smtpPassword : Text;
+    smtpPort : Nat;
+    smtpUsername : Text;
+    updatedAt : Int
+  };
+type NewInstallation__1032172976 =
+  {
+    address : Text;
+    createdAt : Int;
+    history : [{at : Int; online : Bool}];
+    id : Nat;
+    lastCheckedAt : Int;
+    lastError : Text;
+    lastReportAt : Int;
+    lastSeenAt : Int;
+    name : Text;
+    note : Text;
+    online : Bool;
+    reportToken : Text;
+    reportedHostname : Text;
+    reportedStatus : Text;
+    reportedVersion : Text;
+    statusEndpoint : Text
+  };
+type NewInstallation__471566000 =
+  {
+    address : Text;
+    createdAt : Int;
+    id : Nat;
+    lastCheckedAt : Int;
+    lastError : Text;
+    lastReportAt : Int;
+    lastSeenAt : Int;
+    name : Text;
+    note : Text;
+    online : Bool;
+    reportToken : Text;
+    reportedHostname : Text;
+    reportedStatus : Text;
+    reportedVersion : Text;
+    statusEndpoint : Text
+  };
+type NewInstallation__768140214 =
+  {
+    address : Text;
+    alertedAt : Int;
+    createdAt : Int;
+    history : [{at : Int; online : Bool}];
+    id : Nat;
+    lastCheckedAt : Int;
+    lastError : Text;
+    lastReportAt : Int;
+    lastSeenAt : Int;
+    name : Text;
+    note : Text;
+    online : Bool;
+    reportToken : Text;
+    reportedHostname : Text;
+    reportedStatus : Text;
+    reportedVersion : Text;
+    statusEndpoint : Text
+  };
+type NewInstallation__855100327 =
+  {
+    address : Text;
+    createdAt : Int;
+    history : [{at : Int; online : Bool}];
+    id : Nat;
+    lastCheckedAt : Int;
+    lastError : Text;
+    lastReportAt : Int;
+    lastSeenAt : Int;
+    name : Text;
+    note : Text;
+    online : Bool;
+    reportToken : Text;
+    reportedHostname : Text;
+    reportedStatus : Text;
+    reportedVersion : Text;
+    statusEndpoint : Text
+  };
+type NewInstallation__950489976 =
+  {
+    address : Text;
+    createdAt : Int;
+    id : Nat;
+    lastCheckedAt : Int;
+    lastError : Text;
+    lastSeenAt : Int;
+    name : Text;
+    note : Text;
+    online : Bool;
+    statusEndpoint : Text
+  };
+type Node__431649168<K, V> =
+  {#internal : Internal__490304972<K, V>; #leaf : Leaf__980843946<K, V>};
+type OldActor__1058048382 =
+  {
+    accessControlState : AccessControlState__204832294;
+    alertHistory : {var entries : [AlertHistoryEntry__339608244]};
+    alertSettings : {var settings : AlertSettings__134715765};
+    alertState : {var nextAlertId : Nat};
+    installationState : {var nextInstallationId : Nat};
+    installations : Map__708614415<Nat, OldInstallation__288435255>
+  };
+type OldActor__214375113 =
+  {
+    accessControlState : AccessControlState__204832294;
+    alertHistory : {var entries : [AlertHistoryEntry__725287827]};
+    alertSettings : {var settings : OldAlertSettings__807389295};
+    alertState : {var nextAlertId : Nat};
+    installationState : {var nextInstallationId : Nat};
+    installations : Map__708614415<Nat, Installation__654215703>
+  };
+type OldActor__313464652 =
+  {
+    accessControlState : AccessControlState__204832294;
+    installationState : {var nextInstallationId : Nat};
+    installations : Map__708614415<Nat, OldInstallation__410714070>
+  };
+type OldActor__325662370 = {};
+type OldActor__566806077 =
+  {
+    accessControlState : AccessControlState__204832294;
+    installationState : {var nextInstallationId : Nat};
+    installations : Map__708614415<Nat, OldInstallation__587088189>
+  };
+type OldActor__636656785 =
+  {
+    accessControlState : AccessControlState__204832294;
+    alertHistory : {var entries : [AlertHistoryEntry__292412241]};
+    alertSettings : {var settings : OldAlertSettings__72718703};
+    alertState : {var nextAlertId : Nat};
+    installationState : {var nextInstallationId : Nat};
+    installations : Map__708614415<Nat, Installation__684049361>
+  };
+type OldActor__643443169 =
+  {
+    accessControlState : AccessControlState__204832294;
+    installationState : {var nextInstallationId : Nat};
+    installations : Map__708614415<Nat, OldInstallation__111866572>
+  };
+type OldActor__73276738 =
+  {
+    accessControlState : AccessControlState__204832294;
+    installationState : {var nextInstallationId : Nat};
+    installations : Map__708614415<Nat, OldInstallation__964549803>
+  };
+type OldAlertSettings__72718703 =
+  {
+    enabled : Bool;
+    recipientEmail : Text;
+    smtpHost : Text;
+    smtpPassword : Text;
+    smtpPort : Nat;
+    smtpUsername : Text;
+    updatedAt : Int
+  };
+type OldAlertSettings__807389295 =
+  {enabled : Bool; recipientEmail : Text; updatedAt : Int};
+type OldInstallation__111866572 =
+  {
+    address : Text;
+    createdAt : Int;
+    id : Nat;
+    lastCheckedAt : Int;
+    lastError : Text;
+    lastReportAt : Int;
+    lastSeenAt : Int;
+    name : Text;
+    note : Text;
+    online : Bool;
+    reportToken : Text;
+    reportedHostname : Text;
+    reportedStatus : Text;
+    reportedVersion : Text;
+    statusEndpoint : Text
+  };
+type OldInstallation__288435255 =
+  {
+    address : Text;
+    alertedAt : Int;
+    createdAt : Int;
+    history : [{at : Int; online : Bool}];
+    id : Nat;
+    lastCheckedAt : Int;
+    lastError : Text;
+    lastReportAt : Int;
+    lastSeenAt : Int;
+    name : Text;
+    note : Text;
+    online : Bool;
+    reportToken : Text;
+    reportedHostname : Text;
+    reportedStatus : Text;
+    reportedVersion : Text;
+    statusEndpoint : Text
+  };
+type OldInstallation__410714070 =
+  {
+    address : Text;
+    createdAt : Int;
+    id : Nat;
+    lastCheckedAt : Int;
+    lastError : Text;
+    lastSeenAt : Int;
+    name : Text;
+    note : Text;
+    online : Bool
+  };
+type OldInstallation__587088189 =
+  {
+    address : Text;
+    createdAt : Int;
+    history : [{at : Int; online : Bool}];
+    id : Nat;
+    lastCheckedAt : Int;
+    lastError : Text;
+    lastReportAt : Int;
+    lastSeenAt : Int;
+    name : Text;
+    note : Text;
+    online : Bool;
+    reportToken : Text;
+    reportedHostname : Text;
+    reportedStatus : Text;
+    reportedVersion : Text;
+    statusEndpoint : Text
+  };
+type OldInstallation__964549803 =
+  {
+    address : Text;
+    createdAt : Int;
+    id : Nat;
+    lastCheckedAt : Int;
+    lastError : Text;
+    lastSeenAt : Int;
+    name : Text;
+    note : Text;
+    online : Bool;
+    statusEndpoint : Text
+  };
+type ReportHistoryEntry__866432001 =
+  {at : Timestamp__301639476; online : Bool};
+type Timestamp__301639476 = Int;
+type UserRole__256279894 = {#admin; #guest; #user};
+{
+  "00000001_000000" : OldActor__325662370 -> NewActor__563741893;
+  "00000002_000000" : (old : OldActor__313464652) -> NewActor__368071236;
+  "00000003_000000" : (old : OldActor__73276738) -> NewActor__285136420;
+  "00000004_000000" : (old : OldActor__643443169) -> NewActor__141502126;
+  "00000005_000000" : (old : OldActor__566806077) -> NewActor__825219764;
+  "00000006_000000" : (old : OldActor__214375113) -> NewActor__155347611;
+  "00000007_000000" : (old : OldActor__636656785) -> NewActor__827399473;
+  "00000008_000000" : (old : OldActor__1058048382) -> NewActor__1055490902
+}
+actor  {
+  stable accessControlState :
+    {
+      var adminAssigned : Bool;
+      userRoles : Map__708614415<Principal, UserRole__256279894>
+    };
+  stable installationState : {var nextInstallationId : Nat};
+  stable installations :
+    {
+      var root : Node__431649168<Nat, Installation__298307009>;
+      var size : Nat__402453670
+    }
+};

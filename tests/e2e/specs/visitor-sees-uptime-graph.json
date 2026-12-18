@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "visitor-sees-uptime-graph",
+    "kind": "interactive",
+    "goal": "A signed-out visitor sees the uptime graph on the public status view",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "persona": "visitor",
+    "steps": [
+      "Sign in",
+      "Sign out"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Pi-Star Status"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Home Pi-Star"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Last 24 hours"
+      },
+      {
+        "afterStep": 1,
+        "expectNoText": "Add installation"
+      }
+    ]
+  }
+}

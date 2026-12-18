@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-15T11:09:00.781Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"Home Pi-Star\" into textbox \"Name\" in \"Add installation\"",
+        "target": {
+          "role": "textbox",
+          "name": "Name",
+          "placeholder": "e.g. Kitchen Pi-Star",
+          "within": "Add installation"
+        },
+        "value": "Home Pi-Star"
+      },
+      {
+        "name": "type",
+        "summary": "type \"http://192.168.1.50\" into textbox \"HTTP address\" in \"Add installation\"",
+        "target": {
+          "role": "textbox",
+          "name": "HTTP address",
+          "placeholder": "https://pistar.local",
+          "within": "Add installation"
+        },
+        "value": "http://192.168.1.50"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Save\" in \"Add installation\"",
+        "target": {
+          "role": "button",
+          "name": "Save",
+          "within": "Add installation"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "add-installation-shows-report-url.e2e.ts::add-installation-shows-report-url",
+      "targetId": "web",
+      "instructionDigest": "18e7dd1532b5f9a226af71996a31fe91531036d98c5f1f500df7d05e59f856bf",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Filled Name \"Home Pi-Star\" and HTTP address \"http://192.168.1.50\" in the Add installation dialog and pressed Save. The dialog closed with toast \"Installation added.\" and the list now shows \"Home Pi-Star\" with its report URL (http://4fbx2-kt777-77775-aaabq-cai.localhost:8000/report/223619a22a123e21b…",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Pi-Star Status"
+      },
+      {
+        "text": "Push-reported status for your Pi-Star installations"
+      },
+      {
+        "text": "1 installation · 0 online"
+      },
+      {
+        "role": "button",
+        "name": "Add installation"
+      },
+      {
+        "role": "heading",
+        "name": "Home Pi-Star"
+      },
+      {
+        "role": "link",
+        "name": "http://192.168.1.50"
+      },
+      {
+        "text": "Offline"
+      },
+      {
+        "text": "Never reported"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "0 installations · 0 online"
+      },
+      {
+        "role": "heading",
+        "name": "Add installation"
+      },
+      {
+        "text": "Track a Pi-Star device by its HTTP address."
+      },
+      {
+        "text": "Name"
+      },
+      {
+        "role": "textbox",
+        "name": "Name",
+        "placeholder": "e.g. Kitchen Pi-Star"
+      },
+      {
+        "text": "HTTP address"
+      },
+      {
+        "role": "textbox",
+        "name": "HTTP address",
+        "placeholder": "https://pistar.local"
+      },
+      {
+        "text": "Note (optional)"
+      }
+    ],
+    "endWaitMs": 11368,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

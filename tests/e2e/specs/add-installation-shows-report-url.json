@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "add-installation-shows-report-url",
+    "kind": "interactive",
+    "goal": "Add an installation and see its unique report URL and Offline state",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Add installation",
+      "Create an installation named Home Pi-Star with the address http://192.168.1.50 and press Save"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "assert": "The screen shows \"Add installation\""
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Home Pi-Star"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Report URL"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "/report/"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Offline"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Never reported"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "1 installation · 0 online"
+      }
+    ]
+  }
+}

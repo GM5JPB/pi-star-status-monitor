@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "flows": {
+    "add-installation-shows-report-url": {
+      "plan": [
+        "3d4fd881650c6a09",
+        "6ebcb7fdf51e6cee",
+        "7836ff30cc6219a7",
+        "93b6b6fae1515438",
+        "dca023fb5a405f34",
+        "e2743077e775b18c"
+      ],
+      "last": "passed"
+    },
+    "dashboard-shows-installation": {
+      "plan": [
+        "3b4d963360182aec",
+        "5d21093f270a943b",
+        "955d994a835d3e40"
+      ],
+      "last": "passed"
+    },
+    "empty-state": {
+      "plan": [
+        "6ebcb7fdf51e6cee",
+        "dca023fb5a405f34",
+        "e2743077e775b18c"
+      ],
+      "last": "passed"
+    },
+    "empty-state-and-validation": {
+      "plan": [
+        "aa0330b8ec3609c8",
+        "d2878c0f01dbac59"
+      ],
+      "last": "passed"
+    },
+    "no-alerts-entry-point": {
+      "plan": [
+        "5d21093f270a943b",
+        "955d994a835d3e40",
+        "add67903669959d2"
+      ],
+      "last": "passed"
+    },
+    "segmented-uptime-public": {
+      "plan": [
+        "311b73f396983515",
+        "59bbf60ed26b6636",
+        "5c7a5919ebf1db41",
+        "9788f5e70331e15f",
+        "dc0506afad9c33ba"
+      ],
+      "last": "passed"
+    },
+    "visitor-cannot-see-alerts": {
+      "plan": [
+        "4114aa4c381b9277",
+        "5388150feb18a5c3",
+        "a88e7ff34b1ac26b"
+      ],
+      "last": "passed"
+    },
+    "visitor-sees-public-dashboard": {
+      "plan": [
+        "3b4d963360182aec",
+        "5d21093f270a943b",
+        "955d994a835d3e40"
+      ],
+      "last": "passed"
+    },
+    "visitor-sees-uptime-graph": {
+      "plan": [
+        "0aa2fb221732a0d8",
+        "ca1e42796322ba2a"
+      ],
+      "last": "passed"
+    }
+  },
+  "order": [
+    "empty-state-and-validation",
+    "empty-state",
+    "add-installation-shows-report-url",
+    "visitor-cannot-see-alerts",
+    "dashboard-shows-installation",
+    "no-alerts-entry-point",
+    "visitor-sees-uptime-graph",
+    "visitor-sees-public-dashboard",
+    "segmented-uptime-public"
+  ]
+}

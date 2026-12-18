@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-15T10:24:31.681Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"Garage Repeater\" into textbox \"Name\" in \"Edit installation\"",
+        "target": {
+          "role": "textbox",
+          "name": "Name",
+          "placeholder": "e.g. Kitchen Pi-Star",
+          "within": "Edit installation"
+        },
+        "value": "Garage Repeater"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Save\" in \"Edit installation\"",
+        "target": {
+          "role": "button",
+          "name": "Save",
+          "within": "Edit installation"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "edit-and-remove-installation.e2e.ts::edit-and-remove-installation",
+      "targetId": "web",
+      "instructionDigest": "e685fa9972d723b33520e4eef05655c1764cf5ffba6eb8559456a1597963dc6c",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Renamed the installation to \"Garage Repeater\" in the Edit installation dialog and pressed Save. The dialog closed, a toast \"Installation updated.\" appeared, and the list now shows \"Garage Repeater\" (https://garage.example.com, Offline) with Edit/Remove buttons.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Pi-Star Status"
+      },
+      {
+        "text": "Live reachability for your Pi-Star installations"
+      },
+      {
+        "role": "button",
+        "name": "Check now"
+      },
+      {
+        "role": "button",
+        "name": "Add installation"
+      },
+      {
+        "role": "heading",
+        "name": "Home Hotspot"
+      },
+      {
+        "role": "link",
+        "name": "https://pistar.example.com"
+      },
+      {
+        "text": "Offline"
+      },
+      {
+        "text": "Never seen"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Edit installation"
+      },
+      {
+        "text": "Update this installation's details."
+      },
+      {
+        "text": "Name"
+      },
+      {
+        "role": "textbox",
+        "name": "Name",
+        "placeholder": "e.g. Kitchen Pi-Star",
+        "value": "Garage Node"
+      },
+      {
+        "text": "HTTP address"
+      },
+      {
+        "role": "textbox",
+        "name": "HTTP address",
+        "placeholder": "https://pistar.local",
+        "value": "https://garage.example.com"
+      },
+      {
+        "text": "Note (optional)"
+      },
+      {
+        "role": "textbox",
+        "name": "Note (optional)",
+        "placeholder": "Where it lives, what it covers…"
+      }
+    ],
+    "endWaitMs": 11050,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

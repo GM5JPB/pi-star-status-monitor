@@ -1,0 +1,223 @@
+{
+  "version": 1,
+  "flows": {
+    "add-installation-shows-report-url": {
+      "flowId": "add-installation-shows-report-url",
+      "specDigest": "c2ec2346f84200ac5c16243429f759dd71fe608a2c3ff3cd54b47fe017f681f1",
+      "status": "recorded",
+      "recordedAt": "2026-12-15T13:56:59.320Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "f51cfbb406e5909e8c047245fa441fc6ad8b834d424bb64e80e8c22da9878dbf.json",
+        "cfce8d293375f13876ee36051c1708946ea7ccb79a8c47c01150c4932f244a29.json"
+      ],
+      "ranAfter": [
+        "empty-state",
+        "empty-state-and-validation"
+      ],
+      "ranWith": [
+        "empty-state",
+        "empty-state-and-validation"
+      ],
+      "passedTree": "b3dda218d9677e618b4a77d7e37099dfd0413ca9",
+      "visitedPaths": [
+        "/"
+      ]
+    },
+    "dashboard-shows-installation": {
+      "flowId": "dashboard-shows-installation",
+      "specDigest": "92375d802a7e3fb6a9dbb3c791ead3a4132b9dc11c50a800f07441689ef40127",
+      "status": "recorded",
+      "recordedAt": "2026-12-17T08:10:36.920Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "8f22bbaf30fa2df2c2e124de5f0679aa4481c414254226bdf080af24cb291b98.json",
+        "d799b3c92080926e2ba2c099cbf2d4edbb288a39ffff141731afa909301c7324.json",
+        "c6886e7d4f4fcc1c51b073333271e4cefdfee9a986995fffad9fae14ce6ed282.json"
+      ],
+      "ranAfter": [
+        "add-installation-shows-report-url",
+        "empty-state",
+        "empty-state-and-validation",
+        "visitor-cannot-see-alerts"
+      ],
+      "ranWith": [
+        "add-installation-shows-report-url",
+        "empty-state",
+        "empty-state-and-validation",
+        "visitor-cannot-see-alerts"
+      ]
+    },
+    "empty-state": {
+      "flowId": "empty-state",
+      "specDigest": "51d81e60274bc406be53bf951e946cf1e027999cb02ee43078dbd16879deaf4f",
+      "status": "recorded",
+      "recordedAt": "2026-12-15T11:09:13.593Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [],
+      "ranAfter": [
+        "empty-state-and-validation"
+      ],
+      "ranWith": [
+        "empty-state-and-validation"
+      ],
+      "passedTree": "6f345cfec36f7275d79c94d194ce69711b3efc7e",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "empty-state-and-validation": {
+      "flowId": "empty-state-and-validation",
+      "specDigest": "2245a0d270e3b4d989ab4a8b899dacd9b567ff5a6511fdfec0b7eb15056b9c9c",
+      "status": "recorded",
+      "recordedAt": "2026-12-17T08:06:26.051Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "f2d92a11b3635479582c6427e33fa63e69f3ceb5e9e16d4a02b5de19ddb52c81.json",
+        "9e723545b0ce149d94bb7e8db92968228c404fa9ec5fd126125b622007843fd0.json"
+      ],
+      "ranAfter": [],
+      "ranWith": [],
+      "passedTree": "b3dda218d9677e618b4a77d7e37099dfd0413ca9",
+      "visitedPaths": [
+        "/"
+      ]
+    },
+    "no-alerts-entry-point": {
+      "flowId": "no-alerts-entry-point",
+      "specDigest": "b01c902d13a73d0c4e58461b84cfcbaa469d315f77397b5498c3823a944397b2",
+      "status": "recorded",
+      "recordedAt": "2026-12-17T08:06:26.067Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "27e03f90085fbb4726ee4f1c5d82824b0bda919debbd5738d8fbf8b9846445de.json",
+        "9db369caf5cb9db779b7a4d7c257c90300f6718399e26b8202f498636c76caf8.json"
+      ],
+      "ranAfter": [
+        "add-installation-shows-report-url",
+        "dashboard-shows-installation",
+        "empty-state",
+        "empty-state-and-validation",
+        "visitor-cannot-see-alerts"
+      ],
+      "ranWith": [
+        "add-installation-shows-report-url",
+        "dashboard-shows-installation",
+        "empty-state",
+        "empty-state-and-validation",
+        "visitor-cannot-see-alerts"
+      ],
+      "passedTree": "b3dda218d9677e618b4a77d7e37099dfd0413ca9",
+      "visitedPaths": [
+        "/",
+        "/alerts"
+      ]
+    },
+    "segmented-uptime-public": {
+      "flowId": "segmented-uptime-public",
+      "specDigest": "d1672aa821d63638d0bb402b6c07c10e43a4d3de1694fc11d1972a9c927d2d0f",
+      "status": "recorded",
+      "recordedAt": "2026-12-17T08:10:36.930Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "a8571fc082167a569a92701e8ee0af93bbfd9a869e92e81c9e98746f9db85b00.json",
+        "6ab82723bb5a665375cb71d5f0cd560928db68a09e33687a7d0a40d0cddb7a30.json",
+        "39ab84b8adc499c0ada19fa064e4de0654e54e41eb2a67797b7728a7f3305144.json",
+        "3a153e07cd4103a570499e0369863c7e2f39d587c897e1f9bfbf090c187b278c.json"
+      ],
+      "ranAfter": [],
+      "ranWith": []
+    },
+    "visitor-cannot-see-alerts": {
+      "flowId": "visitor-cannot-see-alerts",
+      "specDigest": "f5859dae0b7fb062e0fb6f5aac20bf670eac9c222b8e93ca286c3f4ec6b58085",
+      "status": "recorded",
+      "recordedAt": "2026-12-16T12:13:13.007Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [],
+      "noChangeSteps": [
+        0
+      ],
+      "ranAfter": [
+        "add-installation-shows-report-url",
+        "empty-state",
+        "empty-state-and-validation"
+      ],
+      "ranWith": [
+        "add-installation-shows-report-url",
+        "empty-state",
+        "empty-state-and-validation"
+      ],
+      "passedTree": "6f345cfec36f7275d79c94d194ce69711b3efc7e",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "visitor-sees-public-dashboard": {
+      "flowId": "visitor-sees-public-dashboard",
+      "specDigest": "7325d4a099c0104fa5f753732c68a404bd62044964dc297d0df6d56584e29e30",
+      "status": "recorded",
+      "recordedAt": "2026-12-16T13:41:30.357Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "3baac433446ef3b8a000c0c0f05147fe57be7c681edc0c25e796ad0fd0c19036.json",
+        "b25c0d7eac7899e396ca849c8d5f5157cbcd6a0341e5315aa67f9b3dcb9bb397.json"
+      ],
+      "ranAfter": [
+        "add-installation-shows-report-url",
+        "dashboard-shows-installation",
+        "empty-state",
+        "empty-state-and-validation",
+        "no-alerts-entry-point",
+        "visitor-cannot-see-alerts",
+        "visitor-sees-uptime-graph"
+      ],
+      "ranWith": [
+        "add-installation-shows-report-url",
+        "dashboard-shows-installation",
+        "empty-state",
+        "empty-state-and-validation",
+        "no-alerts-entry-point",
+        "visitor-cannot-see-alerts",
+        "visitor-sees-uptime-graph"
+      ],
+      "passedTree": "b3dda218d9677e618b4a77d7e37099dfd0413ca9",
+      "visitedPaths": [
+        "/"
+      ]
+    },
+    "visitor-sees-uptime-graph": {
+      "flowId": "visitor-sees-uptime-graph",
+      "specDigest": "f937b35244a05fb660297174980b9a86454be15aa95b69ce2f96ff7fae88adac",
+      "status": "recorded",
+      "recordedAt": "2026-12-16T08:37:48.892Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "7de5ff9d1b5ef35160e22a7cfc2fde96eb1f26a3113e3e37262bee81c9b0006a.json",
+        "2890ee8f2f27122694765a6c4af21b3aba7b5c57b6f9597b63bd3cfbb3056ddd.json"
+      ],
+      "ranAfter": [
+        "add-installation-shows-report-url",
+        "dashboard-shows-installation",
+        "empty-state",
+        "empty-state-and-validation",
+        "no-alerts-entry-point",
+        "visitor-cannot-see-alerts"
+      ],
+      "ranWith": [
+        "add-installation-shows-report-url",
+        "dashboard-shows-installation",
+        "empty-state",
+        "empty-state-and-validation",
+        "no-alerts-entry-point",
+        "visitor-cannot-see-alerts"
+      ],
+      "passedTree": "b3dda218d9677e618b4a77d7e37099dfd0413ca9",
+      "visitedPaths": [
+        "/"
+      ]
+    }
+  }
+}

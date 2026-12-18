@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "visitor-cannot-see-alerts",
+    "kind": "interactive",
+    "goal": "A signed-out visitor sees the public dashboard without any alerts entry point",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the dashboard"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Pi-Star Status"
+      },
+      {
+        "afterStep": 0,
+        "expectNoText": "Alert email"
+      }
+    ]
+  }
+}

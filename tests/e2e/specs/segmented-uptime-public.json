@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "segmented-uptime-public",
+    "kind": "interactive",
+    "goal": "An owner adds an installation and sees the uptime graph area with its 24-hour window label and not-enough-history state, and a signed-out visitor still sees it after a reload",
+    "requirementIndexes": [
+      0
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "steps": [
+      "Sign in",
+      "Press Add installation",
+      "Add an installation named Home Pi-Star at http://192.168.1.50 and press Save",
+      "Reload the page",
+      "Sign out"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Pi-Star Status"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "HTTP address"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Home Pi-Star"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Not enough history yet"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Last 24 hours"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "No report"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Pi-Star Status"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Home Pi-Star"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Not enough history yet"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Home Pi-Star"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Not enough history yet"
+      },
+      {
+        "afterStep": 4,
+        "expectNoText": "Add installation"
+      }
+    ]
+  }
+}

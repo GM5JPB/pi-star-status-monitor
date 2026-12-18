@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-15T10:23:42.996Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Add installation\"",
+        "target": {
+          "role": "button",
+          "name": "Add installation"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "edit-and-remove-installation.e2e.ts::edit-and-remove-installation",
+      "targetId": "web",
+      "instructionDigest": "e583712442cc8b647f1072773432029978513d5d83e27e12e3e34d7fdf2d3f35",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed \"Add installation\"; the \"Add installation\" dialog opened with Name, HTTP address, Note (optional) fields and Cancel/Save buttons.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Add installation"
+      },
+      {
+        "text": "Track a Pi-Star device by its HTTP address."
+      },
+      {
+        "text": "Name"
+      },
+      {
+        "role": "textbox",
+        "name": "Name",
+        "placeholder": "e.g. Kitchen Pi-Star"
+      },
+      {
+        "text": "HTTP address"
+      },
+      {
+        "role": "textbox",
+        "name": "HTTP address",
+        "placeholder": "https://pistar.local"
+      },
+      {
+        "text": "Note (optional)"
+      },
+      {
+        "role": "textbox",
+        "name": "Note (optional)",
+        "placeholder": "Where it lives, what it covers…"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Pi-Star Status"
+      },
+      {
+        "text": "Live reachability for your Pi-Star installations"
+      },
+      {
+        "role": "button",
+        "name": "Checking…"
+      },
+      {
+        "role": "button",
+        "name": "Add installation"
+      },
+      {
+        "text": "Checking installation status"
+      },
+      {
+        "role": "heading",
+        "name": "Home Hotspot"
+      },
+      {
+        "role": "link",
+        "name": "https://pistar.example.com"
+      },
+      {
+        "text": "Offline"
+      }
+    ],
+    "endWaitMs": 10618,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

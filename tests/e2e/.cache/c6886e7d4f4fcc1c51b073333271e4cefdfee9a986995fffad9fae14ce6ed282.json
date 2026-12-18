@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-17T08:09:30.315Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"Pi-Star Repeater\" into textbox \"Name\" in \"Add installation\"",
+        "target": {
+          "role": "textbox",
+          "name": "Name",
+          "placeholder": "e.g. Kitchen Pi-Star",
+          "within": "Add installation"
+        },
+        "value": "Pi-Star Repeater"
+      },
+      {
+        "name": "type",
+        "summary": "type \"192.168.1.50\" into textbox \"HTTP address\" in \"Add installation\"",
+        "target": {
+          "role": "textbox",
+          "name": "HTTP address",
+          "placeholder": "https://pistar.local",
+          "within": "Add installation"
+        },
+        "value": "192.168.1.50"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Save\" in \"Add installation\"",
+        "target": {
+          "role": "button",
+          "name": "Save",
+          "within": "Add installation"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Save\" in \"Add installation\"",
+        "target": {
+          "role": "button",
+          "name": "Save",
+          "within": "Add installation"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Save\" in \"Add installation\"",
+        "target": {
+          "role": "button",
+          "name": "Save",
+          "within": "Add installation"
+        }
+      },
+      {
+        "name": "tool",
+        "summary": "tool type (run-time value)",
+        "derived": "pixels"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Save\" in \"Add installation\"",
+        "target": {
+          "role": "button",
+          "name": "Save",
+          "within": "Add installation"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "dashboard-shows-installation.e2e.ts::dashboard-shows-installation",
+      "targetId": "web",
+      "instructionDigest": "eb59fa1fe4e7fda9d039d2cc6245e1fd29800a997056131436e84c4360daa823",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "The dialog rejected the bare \"192.168.1.50\" as an invalid HTTP address, so I entered \"http://192.168.1.50\" and pressed Save. The dialog closed with toast \"Installation added.\" and the dashboard now lists \"Pi-Star Repeater\" (http://192.168.1.50, Offline) alongside Home Pi-Star; header reads \"2 insta…",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Pi-Star Status"
+      },
+      {
+        "text": "Push-reported status for your Pi-Star installations"
+      },
+      {
+        "text": "2 installations · 0 online"
+      },
+      {
+        "role": "button",
+        "name": "Sign out"
+      },
+      {
+        "role": "button",
+        "name": "Add installation"
+      },
+      {
+        "role": "heading",
+        "name": "Home Pi-Star"
+      },
+      {
+        "role": "link",
+        "name": "http://192.168.1.50"
+      },
+      {
+        "text": "Offline"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "1 installation · 0 online"
+      },
+      {
+        "role": "heading",
+        "name": "Add installation"
+      },
+      {
+        "text": "Track a Pi-Star device by its HTTP address."
+      },
+      {
+        "text": "Name"
+      },
+      {
+        "role": "textbox",
+        "name": "Name",
+        "placeholder": "e.g. Kitchen Pi-Star"
+      },
+      {
+        "text": "HTTP address"
+      },
+      {
+        "role": "textbox",
+        "name": "HTTP address",
+        "placeholder": "https://pistar.local"
+      },
+      {
+        "text": "Note (optional)"
+      }
+    ],
+    "endWaitMs": 11768,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

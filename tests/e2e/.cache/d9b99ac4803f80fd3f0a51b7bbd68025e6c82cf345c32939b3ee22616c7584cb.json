@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-15T10:24:31.680Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Edit\" in \"Garage Node\"",
+        "target": {
+          "role": "button",
+          "name": "Edit",
+          "within": "Garage Node"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "edit-and-remove-installation.e2e.ts::edit-and-remove-installation",
+      "targetId": "web",
+      "instructionDigest": "f0137c9270ea4a775c7f0f940e7ae62820b8607760f11324223874d47286f7e3",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed Edit on the \"Garage Node\" installation. The \"Edit installation\" dialog opened with Name \"Garage Node\", HTTP address https://garage.example.com, an empty Note field, and Cancel/Save buttons.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Edit installation"
+      },
+      {
+        "text": "Update this installation's details."
+      },
+      {
+        "text": "Name"
+      },
+      {
+        "role": "textbox",
+        "name": "Name",
+        "placeholder": "e.g. Kitchen Pi-Star",
+        "value": "Garage Node"
+      },
+      {
+        "text": "HTTP address"
+      },
+      {
+        "role": "textbox",
+        "name": "HTTP address",
+        "placeholder": "https://pistar.local",
+        "value": "https://garage.example.com"
+      },
+      {
+        "text": "Note (optional)"
+      },
+      {
+        "role": "textbox",
+        "name": "Note (optional)",
+        "placeholder": "Where it lives, what it covers…"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Pi-Star Status"
+      },
+      {
+        "text": "Live reachability for your Pi-Star installations"
+      },
+      {
+        "role": "button",
+        "name": "Check now"
+      },
+      {
+        "role": "button",
+        "name": "Add installation"
+      },
+      {
+        "role": "heading",
+        "name": "Home Hotspot"
+      },
+      {
+        "role": "link",
+        "name": "https://pistar.example.com"
+      },
+      {
+        "text": "Offline"
+      },
+      {
+        "text": "Never seen"
+      }
+    ],
+    "endWaitMs": 10668,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

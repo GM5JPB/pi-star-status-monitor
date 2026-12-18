@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "visitor-sees-public-dashboard",
+    "kind": "interactive",
+    "goal": "A signed-out visitor sees the public dashboard with the installation list and no owner controls or alert controls",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "persona": "visitor",
+    "steps": [
+      "Sign in",
+      "Sign out"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Pi-Star Status"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Pi-Star Repeater"
+      },
+      {
+        "afterStep": 1,
+        "expectNoText": "Add Installation"
+      },
+      {
+        "afterStep": 1,
+        "expectNoText": "Alerts"
+      }
+    ]
+  }
+}

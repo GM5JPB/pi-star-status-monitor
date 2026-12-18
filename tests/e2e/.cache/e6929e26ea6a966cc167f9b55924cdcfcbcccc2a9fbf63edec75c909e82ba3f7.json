@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-15T10:24:31.682Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Remove\" in \"Garage Repeater\"",
+        "target": {
+          "role": "button",
+          "name": "Remove",
+          "within": "Garage Repeater"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Remove\"",
+        "target": {
+          "role": "button",
+          "name": "Remove"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "edit-and-remove-installation.e2e.ts::edit-and-remove-installation",
+      "targetId": "web",
+      "instructionDigest": "05c231d821b1e3921ff8f4ccb7eebb0e1ed0fe6b62b01152e37b7b90507ef488",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed Remove on \"Garage Repeater\", confirmed in the \"Remove installation?\" dialog. Toast \"Installation removed.\" appeared and the header now reads \"1 installation · 0 online\"; Garage Repeater is no longer listed (only Home Hotspot remains).",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "alertdialog",
+        "name": "Remove installation?"
+      },
+      {
+        "text": "1 installation · 0 online"
+      },
+      {
+        "role": "heading",
+        "name": "Remove installation?"
+      },
+      {
+        "text": "This will stop monitoring \"Garage Repeater\". This action cannot be undone."
+      },
+      {
+        "role": "button",
+        "name": "Cancel"
+      },
+      {
+        "role": "listitem",
+        "name": "Close toast Installation removed."
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Pi-Star Status"
+      },
+      {
+        "text": "Live reachability for your Pi-Star installations"
+      },
+      {
+        "text": "2 installations · 0 online"
+      },
+      {
+        "role": "button",
+        "name": "Check now"
+      },
+      {
+        "role": "button",
+        "name": "Add installation"
+      },
+      {
+        "role": "heading",
+        "name": "Home Hotspot"
+      },
+      {
+        "role": "link",
+        "name": "https://pistar.example.com"
+      },
+      {
+        "text": "Offline"
+      }
+    ],
+    "endWaitMs": 11042,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}
